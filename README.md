@@ -7,19 +7,32 @@ I wanted to take this a step further and challenge myself to implement a fully c
 I decided to use the MNIST dataset for this project and designed a vanilla deep neural network with leaky relu and softmax activation functions and 
 cross-entropy loss to classify digits 0-9 from 28x28 grayscale images (MNIST) with 95% accuracy.
 
-Overall, my model was able to correctly classify 95.05% of the examples it was tested on. 
 
 ## Analysis
+Overall, my model was able to correctly classify 95.05% of the examples it was tested on. 
+
+<div align="center">
+  <img align="center" width="900" src="figures/loss-accuracy.png">
+</div>
+
 The figure above outlines the loss and accuracy measures at each epoch. 
 I chose 10 epochs of training for this task because the validation and training sets for both loss and accuracy more or less converge at this epoch. 
 In other words, continuing to train the model on more epochs would lead to overfitting, as the neural network would start to memorize the training data instead of generalize from it. 
 This would cause training accuracy to balloon while overall accuracy decreases.
+
+<div align="center">
+  <img align="center" width="900" src="figures/misclassifications.png">
+</div>
 
 These two bar graphs show where the model struggled most, broken down by digit class. 
 The left chart shows the raw count of wrong predictions per digit, while the right shows the percentage of wrong predictions per digit. 
 Digits 0 and 1 were classified most accurately, each only contributing <4% to error. 
 These digits have simple and distinct shapes, which likely made it easy for the neural network to pick up on their features. 
 The model performed worst on digits 2, 7, 8, and 9, each contributing >13% to error.
+
+<div align="center">
+  <img align="center" width="900" src="figures/wrong-guesses.png">
+</div>
 
 Digging a little deeper, each of these bar graphs shows which digits the model incorrectly guessed for the four hardest digits: 2, 7, 8, and 9. 
 Digit 2 was most often confused with an 8 (~24% of the time), which would resemble an 8 if its middle diagonal were closed into a loop. 
