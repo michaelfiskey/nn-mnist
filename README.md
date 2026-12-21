@@ -73,3 +73,17 @@ My fully connected model can semi-accurately learn to detect abstract features l
 but it has no built-in way to recognize that a feature in one part of an image is the same as that feature somewhere else. 
 CNNs achieve translational equivariance through the shared weights they use in convolutional filters. 
 This would have made my model far better at classifying features regardless of where they appear in the image.
+
+## Usage
+To run on macOS and Linux:
+```bash
+./run.sh
+```
+
+To run on Windows:
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python nn.py
+```
