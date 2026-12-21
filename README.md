@@ -1,5 +1,7 @@
 # Digit Classifier
 ## Neural Network Built From Scratch
+<em>Note: This project is a re-upload and was completed 05-28-2026.</em>
+
 My machine learning course at UW-Milwaukee taught me the theory behind deep neural networks and 
 how they are implemented through various class projects where I created neural networks with the Sklearn library. 
 I wanted to take this a step further and challenge myself to implement a fully connected neural network from scratch to truly understand the architecture and backpropagation algorithm.
